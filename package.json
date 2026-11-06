@@ -1,0 +1,17 @@
+{
+  "name": "CodigoLimpoSincronizado",
+  "version": "1.0.0",
+  "description": "Algoritmos fundamentais em JavaScript com testes unitários em Jest",
+  "scripts": {
+    "test": "jest --verbose"
+  },
+  "keywords": [
+    "algoritmos",
+    "jest",
+    "testes-unitarios"
+  ],
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
