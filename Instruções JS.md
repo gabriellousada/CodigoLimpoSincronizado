@@ -53,3 +53,8 @@ node src/mdc.js
 - Funções puras, sem efeitos colaterais (a lista original não é alterada na ordenação)
 - Documentação com JSDoc
 - Mínimo de 2 testes por algoritmo, cobrindo casos válidos, limites e erros
+
+- Print dos testes:
+
+- <img width="1534" height="812" alt="image" src="https://github.com/user-attachments/assets/13bf750d-ed41-4f15-81c0-a7d4baa825ec" />
+
